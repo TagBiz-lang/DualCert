@@ -1,0 +1,4 @@
+dataset,n_features,n_certs,avg_k,coverage,verify_selective_ms,cert_bytes,integrity
+cicddos2019_dataset,78,200,32.6,0.952,0.17201,18153,1.0
+CIC-IoT2023-dataset,39,200,19.9,0.9545,0.11376,9854,1.0
+workinghours_merged,78,200,37.6,0.9524,0.19921,20882,1.0

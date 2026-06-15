@@ -1,0 +1,2 @@
+trials,mean_rho_before,mean_rho_after_attack,rho_check_defeated_rate,signature_detection_rate
+500,0.996,0.996,1.0,1.0

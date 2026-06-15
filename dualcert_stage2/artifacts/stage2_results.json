@@ -1,0 +1,88 @@
+{
+  "costs": [
+    {
+      "dataset": "cicddos2019_dataset",
+      "n_features": 78,
+      "n_certs": 200,
+      "avg_k": 32.6,
+      "coverage": 0.952,
+      "verify_selective_ms": 0.17201,
+      "cert_bytes": 18153,
+      "integrity": 1.0
+    },
+    {
+      "dataset": "CIC-IoT2023-dataset",
+      "n_features": 39,
+      "n_certs": 200,
+      "avg_k": 19.9,
+      "coverage": 0.9545,
+      "verify_selective_ms": 0.11376,
+      "cert_bytes": 9854,
+      "integrity": 1.0
+    },
+    {
+      "dataset": "workinghours_merged",
+      "n_features": 78,
+      "n_certs": 200,
+      "avg_k": 37.6,
+      "coverage": 0.9524,
+      "verify_selective_ms": 0.19921,
+      "cert_bytes": 20882,
+      "integrity": 1.0
+    }
+  ],
+  "security": [
+    {
+      "property": "honest_verify",
+      "passed": true
+    },
+    {
+      "property": "tamper_top_feature_caught",
+      "passed": true
+    },
+    {
+      "property": "reorder_caught",
+      "passed": true
+    },
+    {
+      "property": "prediction_tamper_caught",
+      "passed": true
+    },
+    {
+      "property": "provenance_mismatch_caught",
+      "passed": true
+    }
+  ],
+  "scaling": {
+    "ns": [
+      64,
+      128,
+      256,
+      512,
+      1024,
+      2048,
+      4096,
+      8192
+    ],
+    "selective_ms": [
+      0.10264425072818995,
+      0.10714172385632992,
+      0.11651038948912174,
+      0.12312847538851202,
+      0.13090847351122648,
+      0.13840915053151548,
+      0.14696281286887825,
+      0.1534970322002967
+    ],
+    "full_ms": [
+      0.06296048813965172,
+      0.07889879925642163,
+      0.11371537402737886,
+      0.18508806242607534,
+      0.3276137518696487,
+      0.5996690364554524,
+      1.159702512086369,
+      2.27490176136295
+    ]
+  }
+}

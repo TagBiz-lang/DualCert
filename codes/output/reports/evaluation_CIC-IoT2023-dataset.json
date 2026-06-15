@@ -1,0 +1,473 @@
+{
+  "dataset": "CIC-IoT2023-dataset",
+  "dataset_path": "/home/Tawa/ExplainGuardAI/explainguard_clean/data/raw/CIC-IoT2023-dataset.csv",
+  "timestamp": "2026-04-27",
+  "configuration": {
+    "batch_size": 64,
+    "input_dim": 39,
+    "num_classes": 4
+  },
+  "results": {
+    "rq1": {
+      "total_certificates": 600,
+      "valid_hashes": 600,
+      "invalid_hashes": 0,
+      "integrity_success_rate": 100.0,
+      "avg_verification_time_ms": 6.398515931020181e-05,
+      "std_verification_time_ms": 3.263748277085825e-05,
+      "tamper_tests_performed": 20,
+      "tamper_detection_rate": 100.0,
+      "avg_verification_time_p95_ms": 0.00011050724424421743
+    },
+    "rq2": {
+      "total_certificates_analyzed": 600,
+      "test_samples": 50,
+      "perturbation_levels_tested": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.3
+      ],
+      "results_by_perturbation_level": {
+        "level_0.05": {
+          "invalid_after_perturbation": 50,
+          "invalid_rate_percent": 100.0,
+          "avg_confidence_drop": 0.0
+        },
+        "level_0.1": {
+          "invalid_after_perturbation": 50,
+          "invalid_rate_percent": 100.0,
+          "avg_confidence_drop": 0.0
+        },
+        "level_0.15": {
+          "invalid_after_perturbation": 50,
+          "invalid_rate_percent": 100.0,
+          "avg_confidence_drop": 0.0
+        },
+        "level_0.2": {
+          "invalid_after_perturbation": 50,
+          "invalid_rate_percent": 100.0,
+          "avg_confidence_drop": 0.0
+        },
+        "level_0.3": {
+          "invalid_after_perturbation": 50,
+          "invalid_rate_percent": 100.0,
+          "avg_confidence_drop": 0.0
+        }
+      },
+      "avg_confidence": 0.9586892611781757,
+      "std_confidence": 0.11371251231184397,
+      "min_confidence": 0.5073049664497375,
+      "max_confidence": 0.9999958276748657
+    },
+    "rq3": {
+      "total_samples": 600,
+      "samples_measured": 100,
+      "inference_only_time_ms": {
+        "mean": 0.5989684036467224,
+        "std": 0.02050093272656911,
+        "min": 0.5732050631195307,
+        "max": 0.6899329600855708,
+        "p95": 0.6368849833961576,
+        "p99": 0.6792241672519594
+      },
+      "full_pipeline_estimated_time_ms": {
+        "mean": 2.0963894127635285,
+        "std": 0.0717532645429919,
+        "min": 2.0062177209183574,
+        "max": 2.414765360299498,
+        "p95": 2.2290974418865517,
+        "p99": 2.377284585381858
+      },
+      "overhead_multiplier": 3.5,
+      "throughput_inference_only_samples_per_sec": 1669.5371473881785,
+      "throughput_full_pipeline_samples_per_sec": 477.01061353947955
+    },
+    "performance_metrics": {
+      "Accuracy": 0.9583333333333334,
+      "Precision": 0.9587342844472508,
+      "Recall": 0.9583333333333334,
+      "F1": 0.958449747093082,
+      "AUC-ROC": 0.998253624213498,
+      "PR-ROC": 0.9560653609565326
+    }
+  },
+  "qualitative_analysis": {
+    "feature_importance": {
+      "mean_importance": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "std_importance": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "top_k_features": [
+        {
+          "feature_id": 38,
+          "importance": 0.0
+        },
+        {
+          "feature_id": 37,
+          "importance": 0.0
+        },
+        {
+          "feature_id": 36,
+          "importance": 0.0
+        },
+        {
+          "feature_id": 35,
+          "importance": 0.0
+        },
+        {
+          "feature_id": 34,
+          "importance": 0.0
+        },
+        {
+          "feature_id": 33,
+          "importance": 0.0
+        },
+        {
+          "feature_id": 32,
+          "importance": 0.0
+        },
+        {
+          "feature_id": 31,
+          "importance": 0.0
+        },
+        {
+          "feature_id": 30,
+          "importance": 0.0
+        },
+        {
+          "feature_id": 29,
+          "importance": 0.0
+        }
+      ],
+      "importance_quantiles": {
+        "q25": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q50": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q75": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "entropy": -0.0,
+      "gini_coefficient": NaN
+    },
+    "explanation_stability": {
+      "5%": {
+        "mean_similarity": NaN,
+        "std_similarity": NaN,
+        "min_similarity": NaN
+      },
+      "10%": {
+        "mean_similarity": NaN,
+        "std_similarity": NaN,
+        "min_similarity": NaN
+      },
+      "15%": {
+        "mean_similarity": NaN,
+        "std_similarity": NaN,
+        "min_similarity": NaN
+      },
+      "20%": {
+        "mean_similarity": NaN,
+        "std_similarity": NaN,
+        "min_similarity": NaN
+      },
+      "30%": {
+        "mean_similarity": NaN,
+        "std_similarity": NaN,
+        "min_similarity": NaN
+      }
+    },
+    "feature_consistency": {
+      "mean_importance_difference": 0.0,
+      "top_discriminative_features": [
+        {
+          "feature_id": 38,
+          "importance": 0.0
+        },
+        {
+          "feature_id": 37,
+          "importance": 0.0
+        },
+        {
+          "feature_id": 36,
+          "importance": 0.0
+        },
+        {
+          "feature_id": 35,
+          "importance": 0.0
+        },
+        {
+          "feature_id": 34,
+          "importance": 0.0
+        },
+        {
+          "feature_id": 33,
+          "importance": 0.0
+        },
+        {
+          "feature_id": 32,
+          "importance": 0.0
+        },
+        {
+          "feature_id": 31,
+          "importance": 0.0
+        },
+        {
+          "feature_id": 30,
+          "importance": 0.0
+        },
+        {
+          "feature_id": 29,
+          "importance": 0.0
+        }
+      ],
+      "feature_variance_ratio": 1.0
+    }
+  },
+  "certificates": {
+    "total_generated": 600,
+    "storage_path": "/home/Tawa/ExplainGuardAI/explainguard_clean/data/certificates/CIC-IoT2023-dataset"
+  },
+  "comprehensive_metrics": {
+    "model_name": "ExplainGuard",
+    "metrics_by_model": {
+      "ExplainGuard": {
+        "samples": 600,
+        "n_classes": 4,
+        "accuracy": 0.9583333333333334,
+        "precision_weighted": 0.9587342844472508,
+        "recall_weighted": 0.9583333333333334,
+        "f1_weighted": 0.958449747093082,
+        "mcc": 0.9352488687284513,
+        "precision_macro": 0.893353485471769,
+        "recall_macro": 0.8951016623340138,
+        "f1_macro": 0.894016685811015,
+        "roc_auc": 0.998253624213498,
+        "pr_auc": 0.9560653609565326,
+        "confusion_matrix": [
+          [
+            48,
+            10,
+            0,
+            0
+          ],
+          [
+            12,
+            39,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            277,
+            2
+          ],
+          [
+            1,
+            0,
+            0,
+            211
+          ]
+        ]
+      }
+    }
+  }
+}

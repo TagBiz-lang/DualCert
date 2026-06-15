@@ -1,0 +1,6 @@
+attack,trials,detection_rate,note
+random_tamper,5000,1.0,any post-signature edit to qval/pred/id
+replay_signature_authentic,1,0.0,replayed cert is genuinely signed; signature alone cannot detect
+replay_vs_input_binding,1,1.0,caught when verifier checks cert.input_hash against live input
+cert_substitution_vs_binding,1,1.0,caught: substituted cert binds a different input hash
+wrong_model_provenance,1000,1.0,fingerprint mismatch

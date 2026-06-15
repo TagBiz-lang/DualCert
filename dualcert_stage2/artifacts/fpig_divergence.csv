@@ -1,0 +1,4 @@
+dataset,n_features,mean_cosine_FPIG_vs_GxI,mean_spearman_FPIG_vs_GxI,frac_topk_set_differs
+cicddos2019_dataset,78,0.9487,0.9662,0.45
+CIC-IoT2023-dataset,39,0.893,0.8542,0.975
+workinghours_merged,78,0.9293,0.9253,0.86

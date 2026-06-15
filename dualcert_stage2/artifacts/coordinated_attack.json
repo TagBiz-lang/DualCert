@@ -1,0 +1,7 @@
+{
+  "trials": 500,
+  "mean_rho_before": 0.996,
+  "mean_rho_after_attack": 0.996,
+  "rho_check_defeated_rate": 1.0,
+  "signature_detection_rate": 1.0
+}

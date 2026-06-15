@@ -1,0 +1,6 @@
+property,passed
+honest_verify,True
+tamper_top_feature_caught,True
+reorder_caught,True
+prediction_tamper_caught,True
+provenance_mismatch_caught,True

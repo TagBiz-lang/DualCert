@@ -1,0 +1,32 @@
+[
+  {
+    "attack": "random_tamper",
+    "trials": 5000,
+    "detection_rate": 1.0,
+    "note": "any post-signature edit to qval/pred/id"
+  },
+  {
+    "attack": "replay_signature_authentic",
+    "trials": 1,
+    "detection_rate": 0.0,
+    "note": "replayed cert is genuinely signed; signature alone cannot detect"
+  },
+  {
+    "attack": "replay_vs_input_binding",
+    "trials": 1,
+    "detection_rate": 1.0,
+    "note": "caught when verifier checks cert.input_hash against live input"
+  },
+  {
+    "attack": "cert_substitution_vs_binding",
+    "trials": 1,
+    "detection_rate": 1.0,
+    "note": "caught: substituted cert binds a different input hash"
+  },
+  {
+    "attack": "wrong_model_provenance",
+    "trials": 1000,
+    "detection_rate": 1.0,
+    "note": "fingerprint mismatch"
+  }
+]

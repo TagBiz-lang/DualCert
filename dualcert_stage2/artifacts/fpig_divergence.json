@@ -1,0 +1,23 @@
+[
+  {
+    "dataset": "cicddos2019_dataset",
+    "n_features": 78,
+    "mean_cosine_FPIG_vs_GxI": 0.9487,
+    "mean_spearman_FPIG_vs_GxI": 0.9662,
+    "frac_topk_set_differs": 0.45
+  },
+  {
+    "dataset": "CIC-IoT2023-dataset",
+    "n_features": 39,
+    "mean_cosine_FPIG_vs_GxI": 0.893,
+    "mean_spearman_FPIG_vs_GxI": 0.8542,
+    "frac_topk_set_differs": 0.975
+  },
+  {
+    "dataset": "workinghours_merged",
+    "n_features": 78,
+    "mean_cosine_FPIG_vs_GxI": 0.9293,
+    "mean_spearman_FPIG_vs_GxI": 0.9253,
+    "frac_topk_set_differs": 0.86
+  }
+]

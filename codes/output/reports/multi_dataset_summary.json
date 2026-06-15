@@ -1,0 +1,331 @@
+{
+  "total_datasets": 4,
+  "successful": 4,
+  "failed": 0,
+  "datasets": {
+    "BCC-Cpacket-Cloud-DDoS": {
+      "status": "success",
+      "path": "/home/Tawa/ExplainGuardAI/explainguard_clean/data/raw/BCC-Cpacket-Cloud-DDoS.csv",
+      "certificates_generated": 119,
+      "rq1": {
+        "total_certificates": 119,
+        "valid_hashes": 119,
+        "invalid_hashes": 0,
+        "integrity_success_rate": 100.0,
+        "avg_verification_time_ms": 6.345124179575624e-05,
+        "std_verification_time_ms": 3.993240874716942e-05,
+        "tamper_tests_performed": 20,
+        "tamper_detection_rate": 100.0,
+        "avg_verification_time_p95_ms": 8.208444342017163e-05
+      },
+      "rq2": {
+        "total_certificates_analyzed": 119,
+        "test_samples": 50,
+        "perturbation_levels_tested": [
+          0.05,
+          0.1,
+          0.15,
+          0.2,
+          0.3
+        ],
+        "results_by_perturbation_level": {
+          "level_0.05": {
+            "invalid_after_perturbation": 50,
+            "invalid_rate_percent": 100.0,
+            "avg_confidence_drop": 0.0
+          },
+          "level_0.1": {
+            "invalid_after_perturbation": 50,
+            "invalid_rate_percent": 100.0,
+            "avg_confidence_drop": 0.0
+          },
+          "level_0.15": {
+            "invalid_after_perturbation": 50,
+            "invalid_rate_percent": 100.0,
+            "avg_confidence_drop": 0.0
+          },
+          "level_0.2": {
+            "invalid_after_perturbation": 50,
+            "invalid_rate_percent": 100.0,
+            "avg_confidence_drop": 0.0
+          },
+          "level_0.3": {
+            "invalid_after_perturbation": 50,
+            "invalid_rate_percent": 100.0,
+            "avg_confidence_drop": 0.0
+          }
+        },
+        "avg_confidence": 0.4010301074560951,
+        "std_confidence": 0.15855882399258406,
+        "min_confidence": 0.1397964060306549,
+        "max_confidence": 0.8461750745773315
+      },
+      "rq3": {
+        "total_samples": 119,
+        "samples_measured": 100,
+        "inference_only_time_ms": {
+          "mean": 0.588583362987265,
+          "std": 0.017693144736015097,
+          "min": 0.5656530847772956,
+          "max": 0.6801879499107599,
+          "p95": 0.6257083790842444,
+          "p99": 0.6458617723546924
+        },
+        "full_pipeline_estimated_time_ms": {
+          "mean": 2.0600417704554275,
+          "std": 0.06192600657605284,
+          "min": 1.9797857967205346,
+          "max": 2.3806578246876597,
+          "p95": 2.1899793267948553,
+          "p99": 2.260516203241423
+        },
+        "overhead_multiplier": 3.5,
+        "throughput_inference_only_samples_per_sec": 1698.9946758342824,
+        "throughput_full_pipeline_samples_per_sec": 485.42705023836635
+      }
+    },
+    "CIC-IoT2023-dataset": {
+      "status": "success",
+      "path": "/home/Tawa/ExplainGuardAI/explainguard_clean/data/raw/CIC-IoT2023-dataset.csv",
+      "certificates_generated": 600,
+      "rq1": {
+        "total_certificates": 600,
+        "valid_hashes": 600,
+        "invalid_hashes": 0,
+        "integrity_success_rate": 100.0,
+        "avg_verification_time_ms": 6.398515931020181e-05,
+        "std_verification_time_ms": 3.263748277085825e-05,
+        "tamper_tests_performed": 20,
+        "tamper_detection_rate": 100.0,
+        "avg_verification_time_p95_ms": 0.00011050724424421743
+      },
+      "rq2": {
+        "total_certificates_analyzed": 600,
+        "test_samples": 50,
+        "perturbation_levels_tested": [
+          0.05,
+          0.1,
+          0.15,
+          0.2,
+          0.3
+        ],
+        "results_by_perturbation_level": {
+          "level_0.05": {
+            "invalid_after_perturbation": 50,
+            "invalid_rate_percent": 100.0,
+            "avg_confidence_drop": 0.0
+          },
+          "level_0.1": {
+            "invalid_after_perturbation": 50,
+            "invalid_rate_percent": 100.0,
+            "avg_confidence_drop": 0.0
+          },
+          "level_0.15": {
+            "invalid_after_perturbation": 50,
+            "invalid_rate_percent": 100.0,
+            "avg_confidence_drop": 0.0
+          },
+          "level_0.2": {
+            "invalid_after_perturbation": 50,
+            "invalid_rate_percent": 100.0,
+            "avg_confidence_drop": 0.0
+          },
+          "level_0.3": {
+            "invalid_after_perturbation": 50,
+            "invalid_rate_percent": 100.0,
+            "avg_confidence_drop": 0.0
+          }
+        },
+        "avg_confidence": 0.9586892611781757,
+        "std_confidence": 0.11371251231184397,
+        "min_confidence": 0.5073049664497375,
+        "max_confidence": 0.9999958276748657
+      },
+      "rq3": {
+        "total_samples": 600,
+        "samples_measured": 100,
+        "inference_only_time_ms": {
+          "mean": 0.5989684036467224,
+          "std": 0.02050093272656911,
+          "min": 0.5732050631195307,
+          "max": 0.6899329600855708,
+          "p95": 0.6368849833961576,
+          "p99": 0.6792241672519594
+        },
+        "full_pipeline_estimated_time_ms": {
+          "mean": 2.0963894127635285,
+          "std": 0.0717532645429919,
+          "min": 2.0062177209183574,
+          "max": 2.414765360299498,
+          "p95": 2.2290974418865517,
+          "p99": 2.377284585381858
+        },
+        "overhead_multiplier": 3.5,
+        "throughput_inference_only_samples_per_sec": 1669.5371473881785,
+        "throughput_full_pipeline_samples_per_sec": 477.01061353947955
+      }
+    },
+    "cicddos2019_dataset": {
+      "status": "success",
+      "path": "/home/Tawa/ExplainGuardAI/explainguard_clean/data/raw/cicddos2019_dataset.csv",
+      "certificates_generated": 600,
+      "rq1": {
+        "total_certificates": 600,
+        "valid_hashes": 600,
+        "invalid_hashes": 0,
+        "integrity_success_rate": 100.0,
+        "avg_verification_time_ms": 7.009754578272502e-05,
+        "std_verification_time_ms": 3.6365681800913804e-05,
+        "tamper_tests_performed": 20,
+        "tamper_detection_rate": 100.0,
+        "avg_verification_time_p95_ms": 0.00015005934983491898
+      },
+      "rq2": {
+        "total_certificates_analyzed": 600,
+        "test_samples": 50,
+        "perturbation_levels_tested": [
+          0.05,
+          0.1,
+          0.15,
+          0.2,
+          0.3
+        ],
+        "results_by_perturbation_level": {
+          "level_0.05": {
+            "invalid_after_perturbation": 50,
+            "invalid_rate_percent": 100.0,
+            "avg_confidence_drop": 0.0
+          },
+          "level_0.1": {
+            "invalid_after_perturbation": 50,
+            "invalid_rate_percent": 100.0,
+            "avg_confidence_drop": 0.0
+          },
+          "level_0.15": {
+            "invalid_after_perturbation": 50,
+            "invalid_rate_percent": 100.0,
+            "avg_confidence_drop": 0.0
+          },
+          "level_0.2": {
+            "invalid_after_perturbation": 50,
+            "invalid_rate_percent": 100.0,
+            "avg_confidence_drop": 0.0
+          },
+          "level_0.3": {
+            "invalid_after_perturbation": 50,
+            "invalid_rate_percent": 100.0,
+            "avg_confidence_drop": 0.0
+          }
+        },
+        "avg_confidence": 0.9619040620326996,
+        "std_confidence": 0.07970837485193,
+        "min_confidence": 0.5852140188217163,
+        "max_confidence": 0.9997242093086243
+      },
+      "rq3": {
+        "total_samples": 600,
+        "samples_measured": 100,
+        "inference_only_time_ms": {
+          "mean": 0.603011236526072,
+          "std": 0.028319622264053098,
+          "min": 0.5743360379710793,
+          "max": 0.7587580475956202,
+          "p95": 0.6727601459715515,
+          "p99": 0.6870810408145193
+        },
+        "full_pipeline_estimated_time_ms": {
+          "mean": 2.110539327841252,
+          "std": 0.09911867792418583,
+          "min": 2.0101761328987777,
+          "max": 2.6556531665846705,
+          "p95": 2.3546605109004304,
+          "p99": 2.4047836428508176
+        },
+        "overhead_multiplier": 3.5,
+        "throughput_inference_only_samples_per_sec": 1658.3438905068622,
+        "throughput_full_pipeline_samples_per_sec": 473.8125401448178
+      }
+    },
+    "workinghours_merged": {
+      "status": "success",
+      "path": "/home/Tawa/ExplainGuardAI/explainguard_clean/data/raw/workinghours_merged.csv",
+      "certificates_generated": 600,
+      "rq1": {
+        "total_certificates": 600,
+        "valid_hashes": 600,
+        "invalid_hashes": 0,
+        "integrity_success_rate": 100.0,
+        "avg_verification_time_ms": 6.656860932707787e-05,
+        "std_verification_time_ms": 2.9465288511204998e-05,
+        "tamper_tests_performed": 20,
+        "tamper_detection_rate": 100.0,
+        "avg_verification_time_p95_ms": 0.00014097895473241806
+      },
+      "rq2": {
+        "total_certificates_analyzed": 600,
+        "test_samples": 50,
+        "perturbation_levels_tested": [
+          0.05,
+          0.1,
+          0.15,
+          0.2,
+          0.3
+        ],
+        "results_by_perturbation_level": {
+          "level_0.05": {
+            "invalid_after_perturbation": 50,
+            "invalid_rate_percent": 100.0,
+            "avg_confidence_drop": 0.0
+          },
+          "level_0.1": {
+            "invalid_after_perturbation": 50,
+            "invalid_rate_percent": 100.0,
+            "avg_confidence_drop": 0.0
+          },
+          "level_0.15": {
+            "invalid_after_perturbation": 50,
+            "invalid_rate_percent": 100.0,
+            "avg_confidence_drop": 0.0
+          },
+          "level_0.2": {
+            "invalid_after_perturbation": 50,
+            "invalid_rate_percent": 100.0,
+            "avg_confidence_drop": 0.0
+          },
+          "level_0.3": {
+            "invalid_after_perturbation": 50,
+            "invalid_rate_percent": 100.0,
+            "avg_confidence_drop": 0.0
+          }
+        },
+        "avg_confidence": 0.9678903371592362,
+        "std_confidence": 0.08448491925816713,
+        "min_confidence": 0.4439282715320587,
+        "max_confidence": 0.9984367489814758
+      },
+      "rq3": {
+        "total_samples": 600,
+        "samples_measured": 100,
+        "inference_only_time_ms": {
+          "mean": 0.5937569821253419,
+          "std": 0.018050406434471426,
+          "min": 0.5739949410781264,
+          "max": 0.6921259919181466,
+          "p95": 0.6254262640140951,
+          "p99": 0.677124554058537
+        },
+        "full_pipeline_estimated_time_ms": {
+          "mean": 2.0781494374386966,
+          "std": 0.06317642252064999,
+          "min": 2.0089822937734425,
+          "max": 2.422440971713513,
+          "p95": 2.1889919240493327,
+          "p99": 2.3699359392048795
+        },
+        "overhead_multiplier": 3.5,
+        "throughput_inference_only_samples_per_sec": 1684.1907212956366,
+        "throughput_full_pipeline_samples_per_sec": 481.19734894161047
+      }
+    }
+  }
+}

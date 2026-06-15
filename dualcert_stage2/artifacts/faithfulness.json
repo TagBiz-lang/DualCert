@@ -1,0 +1,105 @@
+{
+  "faithfulness": [
+    {
+      "dataset": "cicddos2019_dataset",
+      "method": "FPIG",
+      "deletion_auc": 0.28,
+      "insertion_auc": 0.7893,
+      "infidelity": 0.049
+    },
+    {
+      "dataset": "cicddos2019_dataset",
+      "method": "GradxInput",
+      "deletion_auc": 0.2765,
+      "insertion_auc": 0.7802,
+      "infidelity": 0.0497
+    },
+    {
+      "dataset": "cicddos2019_dataset",
+      "method": "DeepLIFT",
+      "deletion_auc": 0.28,
+      "insertion_auc": 0.7893,
+      "infidelity": 0.049
+    },
+    {
+      "dataset": "cicddos2019_dataset",
+      "method": "IG",
+      "deletion_auc": 0.3187,
+      "insertion_auc": 0.7453,
+      "infidelity": 0.0498
+    },
+    {
+      "dataset": "CIC-IoT2023-dataset",
+      "method": "FPIG",
+      "deletion_auc": 0.5092,
+      "insertion_auc": 0.8994,
+      "infidelity": 0.0166
+    },
+    {
+      "dataset": "CIC-IoT2023-dataset",
+      "method": "GradxInput",
+      "deletion_auc": 0.5337,
+      "insertion_auc": 0.8781,
+      "infidelity": 0.0169
+    },
+    {
+      "dataset": "CIC-IoT2023-dataset",
+      "method": "DeepLIFT",
+      "deletion_auc": 0.5092,
+      "insertion_auc": 0.8994,
+      "infidelity": 0.0166
+    },
+    {
+      "dataset": "CIC-IoT2023-dataset",
+      "method": "IG",
+      "deletion_auc": 0.4925,
+      "insertion_auc": 0.8932,
+      "infidelity": 0.0179
+    },
+    {
+      "dataset": "workinghours_merged",
+      "method": "FPIG",
+      "deletion_auc": 0.529,
+      "insertion_auc": 0.7762,
+      "infidelity": 0.0731
+    },
+    {
+      "dataset": "workinghours_merged",
+      "method": "GradxInput",
+      "deletion_auc": 0.5564,
+      "insertion_auc": 0.7965,
+      "infidelity": 0.0751
+    },
+    {
+      "dataset": "workinghours_merged",
+      "method": "DeepLIFT",
+      "deletion_auc": 0.529,
+      "insertion_auc": 0.7762,
+      "infidelity": 0.0731
+    },
+    {
+      "dataset": "workinghours_merged",
+      "method": "IG",
+      "deletion_auc": 0.4722,
+      "insertion_auc": 0.7943,
+      "infidelity": 0.074
+    }
+  ],
+  "fpig_bound_emp": [
+    {
+      "dataset": "cicddos2019_dataset",
+      "mean_emp_err": 9.9894,
+      "max_emp_err": 89.82175
+    },
+    {
+      "dataset": "CIC-IoT2023-dataset",
+      "mean_emp_err": 4.158,
+      "max_emp_err": 17.4243
+    },
+    {
+      "dataset": "workinghours_merged",
+      "mean_emp_err": 3.3165,
+      "max_emp_err": 35.41056
+    }
+  ]
+}
